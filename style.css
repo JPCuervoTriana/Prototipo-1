@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.roboto-uniquifier {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+#imgb1
+{
+    width: 100%;
+}
+#menuppal{
+    width: 100%;
+    display: flex;
+    position: absolute;
+}
+
+.botonmppal{
+    width: 25%;
+    height: 80px;
+    background-color: #03318c;
+    text-align: center;
+    padding: 35px;
+    color: #2BB9D9;
+    font-weight: bold;
+    box-shadow: 5px 5px 20px 0px black;
+}
+.banner
+{
+position: absolute;
+}
+
+#galeria{
+    display: flex;
+    text-align: center;
+    background-image: url(textura2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+#contvideo{
+    width: 40%;
+    margin-left: 5%;
+    margin-top: 60px;
+}
+
+#contimagen{
+    width: 40%;
+    margin-left: 5%;
+    margin-top: 60px;
+}
+
+#hamiltonfoto{
+    width: 700px;
+    height: 400px;
+    border:1px solid black;
+}
